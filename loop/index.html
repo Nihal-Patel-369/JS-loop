@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Box Generator — Enter a number</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <main class="page">
+        <header class="hero">
+            <h1>Generate Animated Color Boxes</h1>
+            <p>Enter a number and generate that many animated colored boxes.</p>
+        </header>
+
+        <section class="controls" aria-label="controls">
+            <label for="count">Number of boxes</label>
+            <input id="count" type="number" min="1" max="500" value="1" inputmode="numeric" />
+            <div class="buttons">
+                <button id="generate">Generate</button>
+                <button id="clear" class="secondary">Clear</button>
+            </div>
+            <p id="message" role="status" aria-live="polite" class="message"></p>
+        </section>
+
+        <section id="grid" class="grid" aria-live="polite" aria-label="generated boxes">
+        </section>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/app.js" defer></script>
+</body>
+
+</html>
